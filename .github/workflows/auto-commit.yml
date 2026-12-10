@@ -26,3 +26,5 @@ jobs:
           branch: github-actions/auto-commit
           title: "feat: auto commit to trigger new release"
           labels: auto-approve
+          author: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
+          committer: github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>
