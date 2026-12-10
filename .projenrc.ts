@@ -70,6 +70,8 @@ bump.addJobs({
           'branch': 'github-actions/auto-commit',
           'title': commitMessage,
           'labels': 'auto-approve',
+          'author': 'github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>',
+          'committer': 'github-actions[bot] <41898282+github-actions[bot]@users.noreply.github.com>',
         },
       },
     ],
